@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bangalore Home Price Prediction</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="app.js"></script>
+    <link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="img"></div>
+<form class="form">
+    <h2>Area (Square Feet)</h2>
+    <input class="area" type="text" id="uiSqft" name="Squareft" value="1000">
+    
+    <h2>BHK</h2>
+    <div class="switch-field">
+        <input type="radio" name="uiBHK" value="1">1
+        <input type="radio" name="uiBHK" value="2" checked>2
+        <input type="radio" name="uiBHK" value="3">3
+        <input type="radio" name="uiBHK" value="4">4
+        <input type="radio" name="uiBHK" value="5">5
+    </div>
+
+    <h2>Bath</h2>
+    <div class="switch-field">
+        <input type="radio" name="uiBathrooms" value="1">1
+        <input type="radio" name="uiBathrooms" value="2">2
+        <input type="radio" name="uiBathrooms" value="3" checked>3
+        <input type="radio" name="uiBathrooms" value="4">4
+        <input type="radio" name="uiBathrooms" value="5">5
+    </div>
+
+    <h2>Location</h2>
+    <div>
+        <select id="uiLocations">
+            <option value="" disabled selected>Choose a Location</option>
+        </select>
+    </div>
+
+    <button type="button" onclick="onClickedEstimatePrice()">Estimate Price</button>
+
+    <div id="uiEstimatedPrice" class="result"></div>
+</form>
+</body>
+</html>
